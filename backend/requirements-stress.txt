@@ -1,0 +1,2 @@
+# Only for the stress-testing tool (backend/scripts/stress); the application itself does not need it.
+psutil>=6.0

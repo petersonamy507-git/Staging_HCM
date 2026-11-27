@@ -1,0 +1,35 @@
+{
+  "captured": [
+    "PayrollSetup", "SalarySetup", "generatePayroll", "PayrollApprovals", "PayslipApprovals", "AdvanceSalary",
+    "leaveEncashment", "OvertimeRequest", "Allowance", "taxAdjustment", "Deduction", "Bonus", "Reimbursement",
+    "processSalaryDistribution", "Commission", "loanRequest", "loanAdjustment", "ProfitFund", "FundManagement",
+    "salaryChanges", "pfWithdrawal", "HoldSalary", "gratuitywithdrawal", "OpeningPF", "EmployeeRecurringAllowances",
+    "EmployeeRecurringDeductions", "FiscalYear", "GeneralLoanType", "ForexExchangeRate", "CPR", "taxAdjustmentType",
+    "withholdingTaxType", "SalaryDistribution", "AllowanceRate", "PayrollSettings", "budgetedloan",
+    "attendanceReport", "hrReport", "leaveReport", "payrollReport", "empSeparationReport", "assetReport",
+    "expenseReport", "recruitmentReport", "performanceReport", "integrationReport", "budgetReport",
+    "travellingReport", "DeskManagementReport", "trainingReport", "helpdeskReport", "pieceworkReport",
+    "EmployeeExit", "FinalSettlement", "ClearanceApproval", "ExitInterview", "EmpSeparationApprovals",
+    "ClearanceTemplate", "ExitInterviewQuestionnaireCategory", "ExitInterviewTemplate", "EmployeeSeprationSettings",
+    "jobRequest", "JobPost", "jobCandidate", "Screening", "shortlist", "interviewSchedules", "Evaluation",
+    "HiringApprovals", "RecruitmentApprovals", "InterviewTemplate", "expenseRequest", "advanceExpenseRequest",
+    "ExpenseApprovals", "ExpenseCategory", "AssetRequest", "AssetReturnRequest", "AssetApprovals", "ticketrequest",
+    "helpdesktickets", "PerformanceSetup", "performanceReview", "employeeLetters", "letterApprovals",
+    "travellingrequest", "travellingApproval", "automatedReport", "automatedAlerts", "planning", "budgeting",
+    "employeeOnBoard", "onBoardingApproval", "pieceWorkRequest", "pieceWorkApproval", "deskRequest",
+    "TrainingRequest", "TrainingApproval", "emailSetup", "emailSettings", "JVReportIntegration",
+    "integrationSettings", "muqeemIntegration", "abhiIntegration"
+  ],
+  "failed": [
+    { "id": "attendanceReport-detail", "reason": "no report tree items in left panel to select variant" },
+    { "id": "attendanceReport-summary", "reason": "no report tree items in left panel to select variant" },
+    { "id": "hrReport-employeeList", "reason": "Employee List entry not found in report UI" }
+  ],
+  "actionShots": [
+    "employee-add", "leaveRequest-add", "attendanceRequest-add", "department-add", "announcement-add",
+    "OvertimeRequest-add", "loanRequest-add", "AdvanceSalary-add", "EmployeeExit-add", "generatePayroll-run",
+    "user-menu", "others-menu", "notifications", "change-password"
+  ],
+  "lastUrl": "https://ourbasecamp.flowhcm.com/#/dashboard",
+  "totalCopiedToDocs": 117
+}

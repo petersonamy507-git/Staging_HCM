@@ -1,0 +1,478 @@
+{
+ "_note": "Reference values from the FlowHCM screenshots (Attendance Settings 0519-0525, Leave Settings 0551-0556). Cells follow the field order in src/data/catalogs.ts. Payroll setups, loan type and fiscal years: Payroll screenshots 0581-0741.",
+ "catalog-shift": [
+  [
+   "Part Time 8pm to 1am",
+   "18",
+   "20:00",
+   "01:00",
+   "",
+   "",
+   "No",
+   "Yes",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "11 PM to 8 AM",
+   "11 PM to 8 AM",
+   "23:00",
+   "08:00",
+   "",
+   "",
+   "No",
+   "Yes",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "0900 AM 0600 PM",
+   "0900 AM 0600 PM",
+   "09:00",
+   "18:00",
+   "",
+   "",
+   "No",
+   "No",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "1000 AM 0700 PM",
+   "1000 AM 0700 PM",
+   "10:00",
+   "19:00",
+   "",
+   "",
+   "No",
+   "No",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "1100 AM 0800 PM",
+   "1100 AM 0800 PM",
+   "11:00",
+   "20:00",
+   "",
+   "",
+   "No",
+   "No",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "0200 PM 1100 PM",
+   "0200 PM 1100 PM",
+   "14:00",
+   "23:00",
+   "",
+   "",
+   "No",
+   "No",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "0500 PM 0200 AM",
+   "0500 PM 0200 AM",
+   "17:00",
+   "02:00",
+   "",
+   "",
+   "No",
+   "Yes",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "0700 PM 0400 AM",
+   "0700 PM 0400 AM",
+   "19:00",
+   "04:00",
+   "",
+   "",
+   "No",
+   "Yes",
+   "No",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "catalog-exemption-reason-type": [
+  [
+   "Other",
+   "No",
+   "",
+   "Yes"
+  ],
+  [
+   "Was sitting late previous day",
+   "No",
+   "",
+   "No"
+  ]
+ ],
+ "catalog-attendance-reason-type": [
+  [
+   "Other",
+   "No",
+   ""
+  ],
+  [
+   "Forgot to mark the attendance",
+   "No",
+   ""
+  ],
+  [
+   "Was doing work from home",
+   "No",
+   ""
+  ]
+ ],
+ "catalog-leave-type": [
+  [
+   "Annual Leave",
+   "10",
+   [],
+   [],
+   [],
+   "--ALL--",
+   "Yes",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "0",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ],
+  [
+   "Casual Leave",
+   "10",
+   [],
+   [],
+   [],
+   "--ALL--",
+   "Yes",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "0",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ],
+  [
+   "Sick Leave",
+   "10",
+   [],
+   [],
+   [],
+   "--ALL--",
+   "Yes",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "1",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ],
+  [
+   "Maternity Leave",
+   "90",
+   [],
+   [],
+   [],
+   "Female",
+   "Yes",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "1",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ],
+  [
+   "Paternity Leave",
+   "7",
+   [],
+   [],
+   [],
+   "Male",
+   "Yes",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "0",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ],
+  [
+   "Hajj Leave",
+   "14",
+   [],
+   [],
+   [],
+   "--ALL--",
+   "Yes",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "1",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ],
+  [
+   "Unpaid Leave",
+   "0",
+   [],
+   [],
+   [],
+   "--ALL--",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "No",
+   "Full leaves quota will be assigned from the month of joining",
+   "0",
+   "From Joining Date",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "No",
+   "0",
+   "0",
+   "None",
+   "None",
+   "None",
+   "No",
+   "{\"mode\": \"auto\", \"levels\": []}",
+   [
+    "Full Day",
+    "Half Day"
+   ]
+  ]
+ ],
+ "_active": [
+  "catalog-attendance-reason-type",
+  "catalog-exemption-reason-type",
+  "catalog-loan-type",
+  "catalog-payroll-setup",
+  "catalog-shift"
+ ],
+ "catalog-payroll-setup": [
+  [
+   "Apex Solutions"
+  ],
+  [
+   "Codified Digital Studios"
+  ],
+  [
+   "Ink Blaze"
+  ],
+  [
+   "Inoviotech Pvt Ltd"
+  ],
+  [
+   "JD Tech"
+  ],
+  [
+   "Orion Studios"
+  ],
+  [
+   "PSEB Apex Solutions"
+  ],
+  [
+   "PSEB Codified Digital Studios"
+  ],
+  [
+   "PSEB Ink Blaze"
+  ]
+ ],
+ "catalog-loan-type": [
+  [
+   "Other Loans",
+   "Employee Loan",
+   "Applicable from Joining Date",
+   "No",
+   "No",
+   "0",
+   "No",
+   "No",
+   "No"
+  ]
+ ],
+ "catalog-fiscal-year": [
+  [
+   "2025-2026",
+   "2025-07-01",
+   "2026-06-30",
+   "No"
+  ],
+  [
+   "2026-2027",
+   "2026-07-01",
+   "2027-06-30",
+   "Yes"
+  ]
+ ],
+ "catalog-attendance-penalty-rule": [
+  [
+   "3 Lates = 1 Day",
+   "--ALL--",
+   "Late",
+   "Deduct Salary based on Count",
+   "3",
+   "None",
+   "1",
+   "Every Time",
+   "ALL",
+   "ALL",
+   "0",
+   "Full Day",
+   "No",
+   "No",
+   ""
+  ]
+ ]
+}

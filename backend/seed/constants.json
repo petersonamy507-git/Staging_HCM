@@ -1,0 +1,24 @@
+{
+  "_note": "Standard HR vocabulary used to initialise Organization > Constant. Values are generic, not tenant data. Each value list follows the field order of the constant in src/data/constants.ts. Only constants with no rows are seeded.",
+  "active": ["document-type", "marital-status", "exit-type", "resign-type", "transition-type", "transition-nature", "gender"],
+  "data": {
+    "employee-status": [["Permanent", "Yes", "No"], ["Contractual", "No", "Yes"], ["Probation", "No", "No"]],
+    "allowance-title": [["Basic Salary", "Yes", "Amount Wise"], ["House Allowance", "Both", "Amount Wise"], ["Medical", "Both", "Amount Wise"], ["Utilities", "Both", "Amount Wise"], ["Transportation Allowance", "Both", "Amount Wise"]],
+    "deduction-title": [["Other", "Income Tax", "Yes"], ["Other", "EOBI", "Yes"], ["Other", "LWP Deduction", "Yes"]],
+    "job-field": [["Other"], ["Accounts & Finance"], ["Administration"], ["Information Technology"]],
+    "grade": [["A"], ["B"], ["C"]],
+    "employer-bank": [["Habib Bank Limited"], ["United Bank Limited"], ["Meezan Bank"]],
+    "employee-bank": [["HBL", "HBL"], ["UBL", "UBL"], ["Meezan Bank", "MEZN"]],
+    "country": [["Pakistan", "PK"]],
+    "province": [["Sindh", "Pakistan"], ["Punjab", "Pakistan"], ["Khyber Pakhtunkhwa", "Pakistan"], ["Balochistan", "Pakistan"]],
+    "city": [["Karachi", "Pakistan", "Sindh"], ["Lahore", "Pakistan", "Punjab"], ["Peshawar", "Pakistan", "Khyber Pakhtunkhwa"], ["Quetta", "Pakistan", "Balochistan"]],
+    "area": [["DHA", "Pakistan", "Sindh", "Karachi"], ["Clifton", "Pakistan", "Sindh", "Karachi"], ["Gulshan-e-Iqbal", "Pakistan", "Sindh", "Karachi"]],
+    "document-type": [["CV"], ["Degree"], ["Experience Letter"], ["Certificate"], ["CNIC"]],
+    "marital-status": [["Single"], ["Married"], ["Divorced"], ["Widowed"]],
+    "gender": [["Male"], ["Female"]],
+    "exit-type": [["Resignation", "Yes"], ["Termination", "No"], ["Retirement", "No"], ["Death", "No"], ["End Of Contract", "No"], ["Absconded", "No"]],
+    
+    "transition-type": [["Demote"], ["Promote"]],
+    "transition-nature": [["Involuntary", "Demote"], ["Absenteeism", "Demote"], ["Seniority Based", "Promote"], ["Merit Based", "Promote"]]
+  }
+}

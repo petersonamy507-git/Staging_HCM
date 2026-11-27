@@ -1,0 +1,714 @@
+{
+ "columns": [
+  "Reason",
+  "Category",
+  "Eligible for Rehire",
+  "Cooling Off",
+  "Cooling Off (Notice Not Served)",
+  "Notice Deduction",
+  "Definition",
+  "Comments"
+ ],
+ "rows": [
+  [
+   "Medical and Health Issues - Self",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "Due to bad health or medical issue (If an employee submits his/her relevant medical documents which shows that the medical condition is not allowing him/her to perform their duties, HR will waive off his/her notice period)",
+   "Notice served or waived off: Medical Document Submitted. Notice not served: Medical Document not Submitted."
+  ],
+  [
+   "Medical and Health Issues - Family",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns due to a health issue of a family member.",
+   "Notice served or waived off: Medical Document submitted. Notice not served: Medical Document not Submitted."
+  ],
+  [
+   "Dissatisfied with Salary Benefits",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee is not satisfied with his/her compensation and benefits",
+   ""
+  ],
+  [
+   "Dissatisfied with the Company",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee is not satisfied with company polices and SOP",
+   ""
+  ],
+  [
+   "Dissatisfied with the Management",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee is not satisfied with the company management",
+   ""
+  ],
+  [
+   "Campaign Shutdown",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "In cases where a client withdraws their campaign from our company, and the employee is offered another team but s/he is not willing to work in that campaign and resigns from the duty on his/her own accord.",
+   ""
+  ],
+  [
+   "Family issues",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns due to any family related issue.",
+   ""
+  ],
+  [
+   "Marriage",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns from his/her position due to his/her marriage.",
+   ""
+  ],
+  [
+   "New Job",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "Resigned for better opportunity",
+   ""
+  ],
+  [
+   "Shift Issue",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns as s/he is unable to perform his/her duties in the assigned shift",
+   ""
+  ],
+  [
+   "Studies",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns to pursue his/her higher studies",
+   ""
+  ],
+  [
+   "Transportation",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns when s/he is not able to manage transportation",
+   ""
+  ],
+  [
+   "Own\\Family Business",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns to join his/her family business or to start his/her own business",
+   ""
+  ],
+  [
+   "Relocation",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns as s/he is vacating a fixed residence in favor of another. Relocation could be",
+   ""
+  ],
+  [
+   "Relocation- Company",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee transfers from one location to another within the company on his/her own accord.",
+   ""
+  ],
+  [
+   "Training Release (Voluntary)",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If a trainee leaves his/her PST due to the following issues: Family issue, New Job, Shift Issue, Studies, Work Pressure, Medical and Health Issues, Relocation.",
+   ""
+  ],
+  [
+   "Anti - Nepotism",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns due to a promotion or transfer of his/her sibling or Spouse, and it is contradicting with Anti-Nepotism policy.",
+   ""
+  ],
+  [
+   "Family Conflict",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns because his/her family is not allowing them to work according to business' requirements",
+   ""
+  ],
+  [
+   "Family Domestic Issues",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns due to family issues that he/she needs to take care off.",
+   ""
+  ],
+  [
+   "Family-Parenting Issue",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns because he/she is unable to look after his/her children due to business requirements.",
+   ""
+  ],
+  [
+   "Family-Shift Issues",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns because s/he is not able to manage their personal and professional life.",
+   ""
+  ],
+  [
+   "Marriage Dissolution (Divorce Separation)",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns due to problems in their married life (Separation/Divorce).",
+   ""
+  ],
+  [
+   "Death of Spouse",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee resigns due to death of his/ her spouse",
+   ""
+  ],
+  [
+   "Transferred to other Entity",
+   "Voluntary",
+   "Yes",
+   "N/A",
+   "N/A",
+   "No",
+   "If an employee is transferred to another entity by the company, Internal Job posting or promotion",
+   ""
+  ],
+  [
+   "Personal Reason",
+   "Voluntary",
+   "Yes",
+   "3 Months",
+   "1 Year",
+   "No",
+   "If an employee did not disclose the reason for his/her resignation. Please ensure that this reason should only be used, if we are unable to establish any contact with the employee or employee is not willing to disclose the reason at all. The utilization of this reason should be discouraged, (Management Approval is required)",
+   ""
+  ],
+  [
+   "Blacklisted",
+   "Voluntary",
+   "No",
+   "N/A",
+   "N/A",
+   "No",
+   "If an employee resigns from his/her current position and the management accepts his resignation considering employee’s tenure and/or request, but the employee was found breaching the company policy and/or was involved in serious unethical activities/conduct.",
+   ""
+  ],
+  [
+   "Physical Assault & Criminal Intimidation",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found assaulting another employee within the company premises and/or caught involved in criminal activities",
+   ""
+  ],
+  [
+   "Carrying Ammunition & Weapons",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found carrying weapons/ammunition within office premises",
+   ""
+  ],
+  [
+   "Financial Fraud",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found deceiving/lying to the company/client or customer to gain financial benefits",
+   ""
+  ],
+  [
+   "Harassment",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found guilty of an action, conduct or behavior which is considered unwelcome, intimidating, upsetting, offensive, embarrassing or humiliating by the receiver, and which unreasonably disrupts people and their work",
+   ""
+  ],
+  [
+   "Theft",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is caught stealing from the office premises",
+   ""
+  ],
+  [
+   "Deceased",
+   "Involuntary",
+   "N/A",
+   "N/A",
+   "N/A",
+   "No",
+   "The deceased is used to refer to a particular person who has recently died.",
+   ""
+  ],
+  [
+   "Political Grouping/Unionization Activities",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee gets involved in political activities within office premises",
+   ""
+  ],
+  [
+   "Bribery & Corruption",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found taking bribes or is involved in corruption",
+   ""
+  ],
+  [
+   "Spreading Negativity/ Tarnishing Image of Company",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee gets terminated for spreading negativity among the team members or tarnishing company image on any platform",
+   ""
+  ],
+  [
+   "Unethical Activities",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is involved in unethical activities within office premises",
+   ""
+  ],
+  [
+   "Insubordination",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee does not follow work related instructions form the management",
+   ""
+  ],
+  [
+   "Drug & Alcohol Breach",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found in breach of the Alcohol and Drug policy",
+   "After verification of rehabilitation certificate, they can be rehired after one year"
+  ],
+  [
+   "ISMS Breach",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found in breach of the ISMS policy",
+   ""
+  ],
+  [
+   "Fake Sales",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee is found placing an order for any service/product on behalf of the customer without",
+   ""
+  ],
+  [
+   "Invalid Document /information",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee gets terminated for providing incorrect information on HRIS form or providing any fake/forged document.",
+   ""
+  ],
+  [
+   "Multiple Final Warning - High Severity",
+   "Involuntary",
+   "No",
+   "Permanently",
+   "N/A",
+   "No",
+   "If an employee gets terminated after getting two Final warnings on \"High - Severity\" offence or after getting three Final Warnings of any severity.",
+   "(Vary from Case to Case)"
+  ],
+  [
+   "Abusive on Floor/Company Premises",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found using abusive language within the office premises",
+   ""
+  ],
+  [
+   "Abusive on Phone/Customer",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found using abusive language on call",
+   ""
+  ],
+  [
+   "Misbehavior with Customer",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found Misbehaving with the customer",
+   ""
+  ],
+  [
+   "Misbehavior in Company Premises",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found misbehaving with the company's employee within the office premises",
+   ""
+  ],
+  [
+   "Call Drop",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found Dropping calls after following progressive DAC",
+   ""
+  ],
+  [
+   "Cell Phone Policy Breach",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found using Cell Phone on the Production Floor after following progressive DAC",
+   ""
+  ],
+  [
+   "Dependability Issues",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee's services gets terminated due to dependability issues(i.e. Late arrival, unapproved callout, huddle attendance etc.) after following progressive DAC",
+   ""
+  ],
+  [
+   "Negligence of Duty",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee got terminated for making False entries/ comments, Misrepresentation of Information in customer interaction",
+   ""
+  ],
+  [
+   "Misuse of Grievance Procedure",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found putting an invalid grievance on another employee.",
+   ""
+  ],
+  [
+   "Job Abandonment",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found leaving the station or floor unattended while logged in, leaving station/ premises on AUX/ Break while Customer is on hold. It also includes Leaving office premises and not coming back .",
+   ""
+  ],
+  [
+   "KPI Abuse",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is involved in Intentional acts of abusing KPI's including; Misusing/unauthorized use of manual status, Uninformed logout, Misuse of logins (e.g. unscheduled login) Any instance which fall under KPI fraud",
+   ""
+  ],
+  [
+   "System Malpractice",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is involved in system misuse",
+   ""
+  ],
+  [
+   "NCNS",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "Yes",
+   "If an employee does not report to office without intimating any one.",
+   ""
+  ],
+  [
+   "Performance",
+   "Involuntary",
+   "Yes",
+   "1 Year / 6 Months",
+   "N/A",
+   "No",
+   "If an employee services gets terminated for not meeting the KPIs after following progressive DAC or if the employee's overall scorecard for last consecutive 03 months is U grade",
+   "1 Year / For sales campaign 06 months"
+  ],
+  [
+   "Anti- Nepotism",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "Yes",
+   "If an employee is found in breach of the Anti-Nepotism policy",
+   ""
+  ],
+  [
+   "Sleeping on the Floor",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "Yes",
+   "If an employee is found sleeping on the production floor",
+   ""
+  ],
+  [
+   "Eating Pan/Gutka/Prohibited Items",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "Yes",
+   "If an employee is found Eating Pan/Gutka/Prohibited items within office premises",
+   ""
+  ],
+  [
+   "Moonlighting",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "Yes",
+   "If an employee is found performing one or more employment along with Current employment",
+   ""
+  ],
+  [
+   "Smoking in Unauthorized Areas",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee is found smoking in an unauthorized area",
+   ""
+  ],
+  [
+   "Misuse of Company Property",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "Personal/ unauthorized use of equipment/ Hotline number",
+   ""
+  ],
+  [
+   "Layoff",
+   "Involuntary",
+   "Yes",
+   "3 Months",
+   "N/A",
+   "No",
+   "If the company releases an employee due to a campaign shut down. (in these cases the company will provide a notice period as per the appointment letter)",
+   ""
+  ],
+  [
+   "End of Contract / Internship",
+   "Involuntary",
+   "Yes",
+   "3 Months / Immediately",
+   "N/A",
+   "No",
+   "When an employee's contract with the company expires.",
+   ""
+  ],
+  [
+   "Did not Return from LOA",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee did not return from approved unpaid leaves for a certain period due to any concern.",
+   ""
+  ],
+  [
+   "Did not Join",
+   "Involuntary",
+   "Yes",
+   "1 Year",
+   "N/A",
+   "No",
+   "If an employee does not join even after signing employment letter etc.",
+   ""
+  ],
+  [
+   "Transfer to other Entity",
+   "Involuntary",
+   "Yes",
+   "N/A",
+   "N/A",
+   "No",
+   "When the company transfers an employee from one entity to another",
+   ""
+  ],
+  [
+   "PST Release (Involuntary)",
+   "Involuntary",
+   "Yes",
+   "3 Months",
+   "N/A",
+   "No",
+   "If an employee is released by the company during the training due to: Misconduct, Malpractice, Performance or Dependability.",
+   "For performance and dependability issue only"
+  ],
+  [
+   "Blacklisted",
+   "Involuntary",
+   "No",
+   "N/A",
+   "N/A",
+   "No",
+   "If an employee is terminated due to any severe policy breach or involved in serious unethical activities and needs to be blacklisted from the company",
+   ""
+  ],
+  [
+   "Misconduct/Policy Breach- Other",
+   "Involuntary",
+   "No",
+   "1 Year",
+   "N/A",
+   "No",
+   "Any misconduct which doesnot fall under the above listed misconduct.(Management Approval Is required)",
+   "Depending on the severity of the incident"
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+.venv
+node_modules
+dist
+_docx_extract
+.env
+*.env.local
+__pycache__
+.pytest_cache
+*.pyc
+backups/
+backend/stress_reports/

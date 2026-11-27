@@ -1,0 +1,2576 @@
+{
+  "/Poll": {
+    "kind": "list",
+    "actions": [
+      "Add New Poll",
+      "Repost"
+    ],
+    "columns": [
+      "Title",
+      "Start",
+      "End",
+      "Status",
+      "Added By"
+    ],
+    "rows": [
+      [
+        "Friday workstation poll",
+        "01-Oct-2026",
+        "20-Oct-2026",
+        "Open",
+        "Employee Three"
+      ],
+      [
+        "Shift preference",
+        "01-Sep-2026",
+        "30-Sep-2026",
+        "Closed",
+        "Employee Four"
+      ]
+    ]
+  },
+  "/gazettedHolidays": {
+    "kind": "list",
+    "actions": [
+      "Add New Gazetted Holidays",
+      "Insert/Exempt"
+    ],
+    "columns": [
+      "Holiday",
+      "Date",
+      "Stations",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Pakistan Day",
+        "23-Mar-2026",
+        "--ALL--",
+        "Active"
+      ],
+      [
+        "Labour Day",
+        "01-May-2026",
+        "--ALL--",
+        "Active"
+      ],
+      [
+        "Independence Day",
+        "14-Aug-2026",
+        "--ALL--",
+        "Active"
+      ],
+      [
+        "Quaid-e-Azam Day",
+        "25-Dec-2026",
+        "--ALL--",
+        "Active"
+      ]
+    ]
+  },
+  "/ipRestriction": {
+    "kind": "list",
+    "actions": [
+      "Export IP Restriction Excel",
+      "Upload Excel",
+      "Location Details",
+      "Save"
+    ],
+    "columns": [
+      "Location",
+      "Latitude",
+      "Longitude",
+      "Radius",
+      "Station"
+    ],
+    "rows": [
+      [
+        "Site 1",
+        "24.8607",
+        "67.0011",
+        "150 m",
+        "Station A"
+      ],
+      [
+        "Site 2",
+        "24.8650",
+        "67.0100",
+        "150 m",
+        "Station B"
+      ]
+    ]
+  },
+  "/project": {
+    "kind": "list",
+    "actions": [
+      "Add New Project"
+    ],
+    "columns": [
+      "Project",
+      "Code",
+      "Department",
+      "Status",
+      "Start"
+    ],
+    "rows": [
+      [
+        "Staff Portal",
+        "PRJ-14",
+        "Development Department",
+        "Active",
+        "02-Jan-2026"
+      ],
+      [
+        "Yearbook 2026",
+        "PRJ-22",
+        "Sales Department",
+        "Active",
+        "01-Jun-2026"
+      ]
+    ]
+  },
+  "/Task": {
+    "kind": "list",
+    "actions": [
+      "Add New Task"
+    ],
+    "columns": [
+      "Task",
+      "Project",
+      "Assignee",
+      "Status",
+      "Due"
+    ],
+    "rows": [
+      [
+        "Homepage layout",
+        "Staff Portal",
+        "Employee One",
+        "Open",
+        "31-Oct-2026"
+      ],
+      [
+        "Cover copy",
+        "Yearbook 2026",
+        "Employee Two",
+        "Open",
+        "15-Nov-2026"
+      ]
+    ]
+  },
+  "/MonthClose": {
+    "kind": "list",
+    "actions": [
+      "Add Month Close",
+      "Ok"
+    ],
+    "columns": [
+      "Month",
+      "Year",
+      "Status",
+      "Closed By"
+    ],
+    "rows": [
+      [
+        "September",
+        "2026",
+        "Closed",
+        "Employee Four"
+      ],
+      [
+        "October",
+        "2026",
+        "Open",
+        "--"
+      ]
+    ]
+  },
+  "/dayClose": {
+    "kind": "list",
+    "actions": [
+      "Process Overtime",
+      "Add Day Close",
+      "Ok"
+    ],
+    "columns": [
+      "Date",
+      "Station",
+      "Status",
+      "Overtime"
+    ],
+    "rows": [
+      [
+        "19-Oct-2026",
+        "Station A",
+        "Closed",
+        "Processed"
+      ],
+      [
+        "20-Oct-2026",
+        "Station A",
+        "Open",
+        "Not processed"
+      ]
+    ]
+  },
+  "/constant": {
+    "kind": "list",
+    "actions": [
+      "Add Entity",
+      "Add WPS Company",
+      "Add License Branch",
+      "Add New Employee Group",
+      "Add New Expense Unit",
+      "Upload Excel"
+    ],
+    "columns": [
+      "Entity",
+      "Name",
+      "Code",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Group",
+        "Example Group",
+        "ZEN",
+        "Active"
+      ],
+      [
+        "Employee Group",
+        "Example Company",
+        "APX",
+        "Active"
+      ],
+      [
+        "WPS Company",
+        "Example Company",
+        "APEX",
+        "Active"
+      ],
+      [
+        "License Branch",
+        "Karachi",
+        "KHI",
+        "Active"
+      ]
+    ]
+  },
+  "/OrganizationSetting": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Company",
+        "text",
+        "Example Company"
+      ],
+      [
+        "Week start",
+        "select",
+        [
+          "Monday",
+          "Sunday"
+        ]
+      ],
+      [
+        "Language",
+        "select",
+        [
+          "English",
+          "Urdu",
+          "Arabic"
+        ]
+      ]
+    ]
+  },
+  "/customFields": {
+    "kind": "list",
+    "actions": [
+      "Add Custom Field"
+    ],
+    "columns": [
+      "Field",
+      "Screen",
+      "Type",
+      "Required"
+    ],
+    "rows": [
+      [
+        "Blood group",
+        "Additional Information",
+        "Text",
+        "No"
+      ],
+      [
+        "Emergency contact",
+        "General Information",
+        "Text",
+        "Yes"
+      ]
+    ]
+  },
+  "/companySettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Company",
+        "text",
+        "Example Company"
+      ],
+      [
+        "Logo name",
+        "text",
+        "apex-logo"
+      ],
+      [
+        "Two-factor sign-in",
+        "select",
+        [
+          "Off",
+          "On"
+        ]
+      ],
+      [
+        "Remote-work attendance",
+        "select",
+        [
+          "Off",
+          "On"
+        ]
+      ]
+    ]
+  },
+  "/biometricDeviceSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Device",
+        "text",
+        "Main Gate"
+      ],
+      [
+        "Station",
+        "select",
+        [
+          "Station A",
+          "Station B",
+          "Station C"
+        ]
+      ],
+      [
+        "Status",
+        "select",
+        [
+          "Online",
+          "Offline"
+        ]
+      ]
+    ]
+  },
+  "/documentManagement": {
+    "kind": "list",
+    "actions": [
+      "Next",
+      "Previous"
+    ],
+    "columns": [
+      "Document type",
+      "Required",
+      "Expiry",
+      "Status"
+    ],
+    "rows": [
+      [
+        "CNIC",
+        "Yes",
+        "Yes",
+        "Active"
+      ],
+      [
+        "Appointment letter",
+        "Yes",
+        "No",
+        "Active"
+      ],
+      [
+        "Photograph",
+        "Yes",
+        "No",
+        "Active"
+      ]
+    ]
+  },
+  "/IdCardTemplate": {
+    "kind": "list",
+    "actions": [
+      "Clear Front",
+      "Clear Back",
+      "Apply to All"
+    ],
+    "columns": [
+      "Template",
+      "Front",
+      "Back",
+      "Applied"
+    ],
+    "rows": [
+      [
+        "Employee card",
+        "Name, code, photo",
+        "Company, department",
+        "All active employees"
+      ]
+    ]
+  },
+  "/emailDomainSetting": {
+    "kind": "list",
+    "actions": [
+      "Add Email Domain"
+    ],
+    "columns": [
+      "Domain",
+      "Status"
+    ],
+    "rows": [
+      [
+        "example.com",
+        "Allowed"
+      ],
+      [
+        "example.org",
+        "Allowed"
+      ]
+    ]
+  },
+  "/EmployeeProfileRequest": {
+    "kind": "list",
+    "actions": [
+      "Add New Employee"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Request",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "Profile change",
+        "Pending",
+        "18-Oct-2026",
+        "Level 1"
+      ]
+    ],
+    "tabs": [
+      "General Information",
+      "Additional Information",
+      "Company Information",
+      "Employee Documents"
+    ],
+    "reportHref": "/reports/employeeprofile"
+  },
+  "/employeeTransfer": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Apply for Employee Transfer"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "From department",
+      "To department",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Five",
+        "EMP-005",
+        "Information Technology Department",
+        "Development Department",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/employeetransferrequestreport"
+  },
+  "/EmployeeRole": {
+    "kind": "list",
+    "actions": [
+      "Employee Role",
+      "Copy Role",
+      "Role Templates",
+      "Ok"
+    ],
+    "columns": [
+      "Role",
+      "Forms",
+      "People",
+      "Status"
+    ],
+    "rows": [
+      [
+        "User",
+        "243",
+        "6",
+        "Active"
+      ],
+      [
+        "Manager",
+        "243",
+        "2",
+        "Active"
+      ]
+    ]
+  },
+  "/EmployeeInfoRequest": {
+    "kind": "list",
+    "actions": [
+      "Apply for Employee Info"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Section",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Company Information",
+        "Pending",
+        "17-Oct-2026",
+        "Level 1"
+      ]
+    ],
+    "tabs": [
+      "General Information",
+      "Additional Information",
+      "Company Information",
+      "Employee Documents"
+    ]
+  },
+  "/EmployeeResignation": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Add New Request"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Notice",
+      "Last day",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "30 days",
+        "30-Nov-2026",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/resignationrequestreport"
+  },
+  "/AdditionalInfoRequest": {
+    "kind": "list",
+    "actions": [
+      "Additional Info Request"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Field",
+      "Requested value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Six",
+        "EMP-006",
+        "Emergency contact",
+        "Updated number",
+        "Pending"
+      ]
+    ]
+  },
+  "/Suggestions": {
+    "kind": "list",
+    "actions": [
+      "Add New Suggestion"
+    ],
+    "columns": [
+      "Title",
+      "Category",
+      "Employee",
+      "Status",
+      "Added On"
+    ],
+    "rows": [
+      [
+        "Cafeteria hours",
+        "Workplace",
+        "Employee One",
+        "Pending",
+        "12-Oct-2026"
+      ]
+    ]
+  },
+  "/EmployeeApproval": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Section",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Company Information",
+        "Pending",
+        "17-Oct-2026",
+        "Level 1"
+      ],
+      [
+        "Employee Seven",
+        "EMP-007",
+        "Profile change",
+        "Pending",
+        "18-Oct-2026",
+        "Level 1"
+      ]
+    ],
+    "tabs": [
+      "General Information",
+      "Additional Information",
+      "Company Information",
+      "Employee Documents"
+    ]
+  },
+  "/AmmendEmployeeDepartment": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Department",
+      "Effective",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Five",
+        "EMP-005",
+        "Development Department",
+        "01-Oct-2026",
+        "Applied"
+      ]
+    ]
+  },
+  "/EmployeeInfoApprovalSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Approval levels",
+        "select",
+        [
+          "1",
+          "2",
+          "3"
+        ]
+      ],
+      [
+        "Notify employee",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ]
+    ]
+  },
+  "/EmployeeFieldMandatorySettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Employee name",
+        "select",
+        [
+          "Required",
+          "Optional"
+        ]
+      ],
+      [
+        "Department",
+        "select",
+        [
+          "Required",
+          "Optional"
+        ]
+      ],
+      [
+        "Joining date",
+        "select",
+        [
+          "Required",
+          "Optional"
+        ]
+      ]
+    ],
+    "tabs": [
+      "General Information",
+      "Additional Information",
+      "Company Information"
+    ],
+    "actions": [
+      "Close"
+    ]
+  },
+  "/SuggestionCategory": {
+    "kind": "list",
+    "actions": [
+      "Add Suggestion Category"
+    ],
+    "columns": [
+      "Category",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Workplace",
+        "Active"
+      ],
+      [
+        "Policy",
+        "Active"
+      ]
+    ]
+  },
+  "/EmployeeSetting": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Code series",
+        "text",
+        "300"
+      ],
+      [
+        "Default role",
+        "select",
+        [
+          "User",
+          "Manager"
+        ]
+      ],
+      [
+        "Notify on create",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ]
+    ],
+    "tabs": [
+      "General Information",
+      "Additional Information",
+      "Company Information"
+    ],
+    "actions": [
+      "Notify",
+      "Close"
+    ]
+  },
+  "/AdditionalInfoSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Custom field",
+        "text",
+        "Blood group"
+      ],
+      [
+        "Visible to employee",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ]
+    ],
+    "tabs": [
+      "General Information",
+      "Additional Information",
+      "Company Information",
+      "Custom Field"
+    ],
+    "actions": [
+      "Close"
+    ]
+  },
+  "/ExemptionRequest": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Add New Request"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Date",
+      "Flag",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "16-Oct-2026",
+        "Late",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/exemptionRequest"
+  },
+  "/worksheet": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add New WorkSheet"
+    ],
+    "columns": [
+      "Employee",
+      "Task",
+      "Date",
+      "Hours",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "Homepage layout",
+        "20-Oct-2026",
+        "6.5",
+        "Submitted"
+      ],
+      [
+        "Employee Two",
+        "Cover copy",
+        "20-Oct-2026",
+        "7.0",
+        "Submitted"
+      ]
+    ]
+  },
+  "/ShiftRequest": {
+    "kind": "list",
+    "actions": [
+      "Add New Request",
+      "Add Multiple Shift Request"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Requested shift",
+      "Date",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Six",
+        "EMP-006",
+        "Morning",
+        "21-Oct-2026",
+        "Pending"
+      ]
+    ]
+  },
+  "/attendanceClose": {
+    "kind": "list",
+    "actions": [
+      "Add Attendance Close",
+      "Preview",
+      "Pdf",
+      "Excel"
+    ],
+    "columns": [
+      "Period",
+      "Station",
+      "Status",
+      "Closed On"
+    ],
+    "rows": [
+      [
+        "01-Oct-2026 to 19-Oct-2026",
+        "Station A",
+        "Closed",
+        "19-Oct-2026"
+      ]
+    ]
+  },
+  "/ammendAttendance": {
+    "kind": "list",
+    "actions": [
+      "Apply Penalty",
+      "Attendance Repost",
+      "Upload Excel",
+      "Repost",
+      "Repost History",
+      "Leave Penalty"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Date",
+      "Flag",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Four",
+        "EMP-004",
+        "15-Oct-2026",
+        "Absent",
+        "Open"
+      ]
+    ]
+  },
+  "/ammendEmployeeShift": {
+    "kind": "list",
+    "actions": [
+      "Copy Shift",
+      "Attendance Repost",
+      "Upload Excel",
+      "Repost",
+      "Repost History",
+      "Previous"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Shift",
+      "From",
+      "To"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "General",
+        "01-Oct-2026",
+        "31-Oct-2026"
+      ]
+    ]
+  },
+  "/timeSheetApproval": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Date",
+      "Type",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Six",
+        "EMP-006",
+        "16-Oct-2026",
+        "Missing punch",
+        "Pending",
+        "Level 1"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "18-Oct-2026",
+        "Late",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/shiftTransferApproval": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Request",
+      "Date",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Swap with Employee Six",
+        "22-Oct-2026",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/schedule": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add New Schedule",
+      "Previous",
+      "Next"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Shift",
+      "From",
+      "To"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "General 09:00-18:00",
+        "01-Oct-2026",
+        "31-Oct-2026"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "General 09:00-18:00",
+        "01-Oct-2026",
+        "31-Oct-2026"
+      ]
+    ],
+    "tabs": [
+      "Scheduled Employees",
+      "UnScheduled Employees"
+    ]
+  },
+  "/ShiftTransferRequest": {
+    "kind": "list",
+    "actions": [
+      "Add Swap Request",
+      "Add Transfer Request"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Type",
+      "With",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Swap",
+        "Employee Six",
+        "Pending"
+      ]
+    ]
+  },
+  "/shift": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Add New Shift"
+    ],
+    "columns": [
+      "Shift",
+      "Start",
+      "End",
+      "Break",
+      "Expected hours"
+    ],
+    "rows": [
+      [
+        "General",
+        "09:00",
+        "18:00",
+        "01:00",
+        "08:00"
+      ],
+      [
+        "Morning",
+        "08:00",
+        "17:00",
+        "01:00",
+        "08:00"
+      ]
+    ],
+    "tabs": [
+      "Shift Details",
+      "Shift Mapping"
+    ],
+    "reportHref": "/reports/shiftreport"
+  },
+  "/exemptionReasonType": {
+    "kind": "list",
+    "actions": [
+      "Add New Type"
+    ],
+    "columns": [
+      "Reason",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Client visit",
+        "Active"
+      ],
+      [
+        "Official duty",
+        "Active"
+      ]
+    ]
+  },
+  "/attendanceReasonType": {
+    "kind": "list",
+    "actions": [
+      "Add New Type"
+    ],
+    "columns": [
+      "Reason",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Forgot punch",
+        "Active"
+      ],
+      [
+        "Device offline",
+        "Active"
+      ]
+    ]
+  },
+  "/attendancePenaltyRule": {
+    "kind": "list",
+    "actions": [
+      "Add New Rule"
+    ],
+    "columns": [
+      "Flag",
+      "Deduction",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Late",
+        "Quarter day after 3",
+        "Active"
+      ],
+      [
+        "Absent",
+        "One day",
+        "Active"
+      ]
+    ]
+  },
+  "/attendanceFlagsExemption": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Ignore Late for managers",
+        "select",
+        [
+          "No",
+          "Yes"
+        ]
+      ],
+      [
+        "Ignore Absent on gazetted holiday",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ]
+    ]
+  },
+  "/attendanceRequestSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Allow back-dated request",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ],
+      [
+        "Days allowed",
+        "text",
+        "7"
+      ]
+    ],
+    "actions": [
+      "Ok"
+    ]
+  },
+  "/attendanceAnalysis": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Present",
+      "Late",
+      "Absent",
+      "Leave"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "16",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "15",
+        "2",
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "/temporaryCard": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Card",
+      "Station",
+      "Status"
+    ],
+    "rows": [
+      [
+        "TMP-04",
+        "Station A",
+        "Available"
+      ],
+      [
+        "TMP-05",
+        "Station B",
+        "Assigned"
+      ]
+    ]
+  },
+  "/temporaryCardAssignment": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Card",
+      "Employee",
+      "From",
+      "To",
+      "Status"
+    ],
+    "rows": [
+      [
+        "TMP-05",
+        "Employee Four",
+        "20-Oct-2026",
+        "20-Oct-2026",
+        "Active"
+      ]
+    ]
+  },
+  "/OpeningleaveBalance": {
+    "kind": "list",
+    "actions": [
+      "Add Opening Leave Balance"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Leave",
+      "Balance",
+      "Year"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Annual",
+        "10.00",
+        "2026"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "Sick",
+        "10.00",
+        "2026"
+      ],
+      [
+        "Employee Six",
+        "EMP-006",
+        "Casual",
+        "10.00",
+        "2026"
+      ]
+    ]
+  },
+  "/compensatoryLeave": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Source",
+      "Hours",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "Holiday Overtime",
+        "8.00",
+        "Approved"
+      ]
+    ],
+    "tabs": [
+      "Working Day Overtime",
+      "Holiday Overtime",
+      "Gazetted Holiday Overtime",
+      "Special Holiday Overtime"
+    ]
+  },
+  "/LeaveReasonType": {
+    "kind": "list",
+    "actions": [
+      "Add New Type"
+    ],
+    "columns": [
+      "Reason",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Personal",
+        "Active"
+      ],
+      [
+        "Medical",
+        "Active"
+      ],
+      [
+        "Family",
+        "Active"
+      ]
+    ]
+  },
+  "/CompensationLeave": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Apply For Multiple Comp O.T."
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Date",
+      "Hours",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "14-Aug-2026",
+        "8.00",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/CompensationLeaveRequestGridReport"
+  },
+  "/leaveApproval": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Leave",
+      "From",
+      "To",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Casual",
+        "22-Oct-2026",
+        "22-Oct-2026",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/leaveType": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Leave",
+        "text",
+        "Annual"
+      ],
+      [
+        "Paid",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ],
+      [
+        "Count holidays",
+        "select",
+        [
+          "No",
+          "Yes"
+        ]
+      ]
+    ],
+    "actions": [
+      "Add Leave Type",
+      "Close"
+    ]
+  },
+  "/leaveQuota": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Annual",
+      "Sick",
+      "Casual"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "14.00",
+        "8.00",
+        "10.00"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "14.00",
+        "8.00",
+        "10.00"
+      ],
+      [
+        "Employee Three",
+        "EMP-003",
+        "14.00",
+        "8.00",
+        "10.00"
+      ],
+      [
+        "Employee Four",
+        "EMP-004",
+        "14.00",
+        "8.00",
+        "10.00"
+      ]
+    ]
+  },
+  "/leaveSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Allow negative balance",
+        "select",
+        [
+          "No",
+          "Yes"
+        ]
+      ],
+      [
+        "Sandwich rule",
+        "select",
+        [
+          "Off",
+          "On"
+        ]
+      ]
+    ],
+    "actions": [
+      "Ok"
+    ]
+  },
+  "/leavePenaltyRule": {
+    "kind": "list",
+    "actions": [
+      "Add New Rule"
+    ],
+    "columns": [
+      "Leave",
+      "Rule",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Unpaid",
+        "Deduct one day from salary",
+        "Active"
+      ]
+    ]
+  },
+  "/SalarySetup": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Basis",
+      "Basic",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Monthly",
+        "85,000",
+        "Active"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "Monthly",
+        "120,000",
+        "Active"
+      ]
+    ],
+    "tabs": [
+      "Monthly Salary",
+      "Hourly Salary",
+      "Daily Salary"
+    ]
+  },
+  "/generatePayroll": {
+    "kind": "list",
+    "actions": [
+      "Run Payroll",
+      "Ok"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Period",
+      "Net",
+      "Status",
+      "Disbursed"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "September 2026",
+        "96,400",
+        "Approved",
+        "Yes"
+      ],
+      [
+        "Employee One",
+        "EMP-001",
+        "September 2026",
+        "132,800",
+        "Approved",
+        "Yes"
+      ]
+    ]
+  },
+  "/PayrollApprovals": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Period",
+      "Net",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Six",
+        "EMP-006",
+        "October 2026",
+        "78,200",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/PayslipApprovals": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Period",
+      "Net",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Four",
+        "EMP-004",
+        "October 2026",
+        "110,500",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/AdvanceSalary": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Upload Excel",
+      "Apply for Advance Salary"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Amount",
+      "Month",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "25,000",
+        "October 2026",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/advancesalaryreport"
+  },
+  "/leaveEncashment": {
+    "kind": "list",
+    "actions": [
+      "Create Leave Settlement",
+      "Create Encashment",
+      "Ok",
+      "Select"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Leave",
+      "Days",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Three",
+        "EMP-003",
+        "Annual",
+        "4",
+        "18,000",
+        "Pending"
+      ]
+    ]
+  },
+  "/OvertimeRequest": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Upload Excel",
+      "Apply for Overtime",
+      "Apply for Prior Overtime",
+      "Apply for multiple Overtime"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Date",
+      "Hours",
+      "Rate",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "18-Oct-2026",
+        "3.0",
+        "Working day",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/OverTimeRequestForAllEmployeesReport"
+  },
+  "/Allowance": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Upload Excel",
+      "Apply for Allowance"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Allowance",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Fuel",
+        "8,000",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/allowanceRequestReport"
+  },
+  "/taxAdjustment": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Apply for Tax Adjustment",
+      "Apply for Opening Tax"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Type",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Four",
+        "EMP-004",
+        "Opening tax",
+        "12,400",
+        "Approved"
+      ]
+    ]
+  },
+  "/Deduction": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Upload Excel",
+      "Apply for Deduction"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Deduction",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Six",
+        "EMP-006",
+        "Advance recovery",
+        "5,000",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/deductionReq"
+  },
+  "/Bonus": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Apply for Bonus"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Bonus",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Eid",
+        "15,000",
+        "Approved"
+      ]
+    ]
+  },
+  "/Reimbursement": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Apply for Reimbursement"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Claim",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "Travel",
+        "4,200",
+        "Pending"
+      ]
+    ]
+  },
+  "/processSalaryDistribution": {
+    "kind": "list",
+    "actions": [
+      "Process Salary Distribution",
+      "Ok"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Bank",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Bank",
+        "96,400",
+        "Ready"
+      ]
+    ]
+  },
+  "/Commission": {
+    "kind": "list",
+    "actions": [
+      "Apply for Commission"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Period",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "September 2026",
+        "12,000",
+        "Pending"
+      ]
+    ]
+  },
+  "/loanRequest": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Apply for Loan (General)",
+      "Apply for Loan (PF)",
+      "Apply for Loan (Gratuity)"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Type",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Four",
+        "EMP-004",
+        "General",
+        "80,000",
+        "Pending"
+      ]
+    ]
+  },
+  "/loanAdjustment": {
+    "kind": "list",
+    "actions": [
+      "Apply for Adjustment (General)",
+      "Apply for Adjustment (PF)",
+      "Apply for Adjustment (Gratuity)"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Type",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Four",
+        "EMP-004",
+        "General",
+        "8,000",
+        "Pending"
+      ]
+    ]
+  },
+  "/ProfitFund": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add Profit Fund"
+    ],
+    "columns": [
+      "Fund",
+      "Year",
+      "Rate",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Profit fund",
+        "2026",
+        "8%",
+        "Active"
+      ]
+    ]
+  },
+  "/FundManagement": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add Provident Fund",
+      "Add VPS"
+    ],
+    "columns": [
+      "Fund",
+      "Employee share",
+      "Employer share",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Provident fund",
+        "8%",
+        "8%",
+        "Active"
+      ],
+      [
+        "VPS",
+        "5%",
+        "0%",
+        "Active"
+      ]
+    ]
+  },
+  "/salaryChanges": {
+    "kind": "list",
+    "actions": [
+      "Export Allowance Changes Excel",
+      "Upload Excel",
+      "Apply for Salary Change"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "From",
+      "To",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "120,000",
+        "130,000",
+        "Pending"
+      ]
+    ]
+  },
+  "/pfWithdrawal": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Apply for PF Withdrawal"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Three",
+        "EMP-003",
+        "40,000",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/pfwithdrawalreport"
+  },
+  "/HoldSalary": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Add New Request"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Month",
+      "Reason",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "October 2026",
+        "Exit in process",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/holdsalaryreport"
+  },
+  "/gratuitywithdrawal": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Apply for Gratuity Withdrawal"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Three",
+        "EMP-003",
+        "60,000",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/GratuitywithdrawReportForAllEmployeesReport"
+  },
+  "/OpeningPF": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add Opening PF"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Balance",
+      "Year"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "24,000",
+        "2026"
+      ]
+    ]
+  },
+  "/EmployeeRecurringAllowances": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add Recurring Allowances"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Allowance",
+      "Amount"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Fuel",
+        "8,000"
+      ]
+    ]
+  },
+  "/EmployeeRecurringDeductions": {
+    "kind": "list",
+    "actions": [
+      "Upload Excel",
+      "Add Recurring Deductions"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Deduction",
+      "Amount"
+    ],
+    "rows": [
+      [
+        "Employee One",
+        "EMP-001",
+        "Provident fund",
+        "8%"
+      ]
+    ]
+  },
+  "/FiscalYear": {
+    "kind": "list",
+    "actions": [
+      "Add Fiscal Year"
+    ],
+    "columns": [
+      "Year",
+      "Start",
+      "End",
+      "Status"
+    ],
+    "rows": [
+      [
+        "2026-2027",
+        "01-Jul-2026",
+        "30-Jun-2027",
+        "Open"
+      ]
+    ]
+  },
+  "/GeneralLoanType": {
+    "kind": "list",
+    "actions": [
+      "Add Loan Type"
+    ],
+    "columns": [
+      "Loan type",
+      "Max amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "General",
+        "200,000",
+        "Active"
+      ],
+      [
+        "PF",
+        "Balance",
+        "Active"
+      ],
+      [
+        "Gratuity",
+        "Balance",
+        "Active"
+      ]
+    ]
+  },
+  "/ForexExchangeRate": {
+    "kind": "list",
+    "actions": [
+      "Add Forex Rate"
+    ],
+    "columns": [
+      "Currency",
+      "Rate",
+      "Date"
+    ],
+    "rows": [
+      [
+        "USD",
+        "278.50",
+        "01-Oct-2026"
+      ]
+    ]
+  },
+  "/CPR": {
+    "kind": "list",
+    "actions": [
+      "Add CPR"
+    ],
+    "columns": [
+      "CPR no.",
+      "Month",
+      "Tax deposited",
+      "Status"
+    ],
+    "rows": [
+      [
+        "CPR-2026-09",
+        "September 2026",
+        "186,000",
+        "Filed"
+      ]
+    ]
+  },
+  "/taxAdjustmentType": {
+    "kind": "list",
+    "actions": [
+      "Add Tax Adjustment Type"
+    ],
+    "columns": [
+      "Type",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Opening tax",
+        "Active"
+      ],
+      [
+        "Manual adjustment",
+        "Active"
+      ]
+    ]
+  },
+  "/withholdingTaxType": {
+    "kind": "list",
+    "actions": [
+      "Add New Type"
+    ],
+    "columns": [
+      "Type",
+      "Rate",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Salary",
+        "Slab",
+        "Active"
+      ]
+    ]
+  },
+  "/SalaryDistribution": {
+    "kind": "list",
+    "actions": [
+      "Add for Salary Distribution",
+      "Ok"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Method",
+      "Share",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Two",
+        "EMP-002",
+        "Bank",
+        "100%",
+        "Active"
+      ]
+    ]
+  },
+  "/AllowanceRate": {
+    "kind": "list",
+    "actions": [
+      "Add Allowance Rate"
+    ],
+    "columns": [
+      "Allowance",
+      "Basis",
+      "Rate",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Fuel",
+        "Fixed",
+        "8,000",
+        "Active"
+      ]
+    ]
+  },
+  "/PayrollSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Pay basis",
+        "select",
+        [
+          "Monthly",
+          "Hourly",
+          "Daily"
+        ]
+      ],
+      [
+        "Edit salary on employee create",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ],
+      [
+        "Protected payslip",
+        "select",
+        [
+          "Off",
+          "On"
+        ]
+      ]
+    ]
+  },
+  "/budgetedloan": {
+    "kind": "list",
+    "actions": [
+      "Apply for Loan (General)"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Budget",
+      "Amount",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Four",
+        "EMP-004",
+        "Staff loan",
+        "50,000",
+        "Pending"
+      ]
+    ]
+  },
+  "/PieceUnit": {
+    "kind": "list",
+    "actions": [
+      "Add"
+    ],
+    "columns": [
+      "Unit",
+      "Rate",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Piece",
+        "25",
+        "Active"
+      ]
+    ]
+  },
+  "/EmployeeExit": {
+    "kind": "list",
+    "actions": [
+      "View Report",
+      "Upload Excel",
+      "Apply for Employee Exit"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Last day",
+      "Clearance",
+      "Interview",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "30-Nov-2026",
+        "Open",
+        "Pending",
+        "Pending"
+      ]
+    ],
+    "reportHref": "/reports/employeeExitReport"
+  },
+  "/FinalSettlement": {
+    "kind": "list",
+    "actions": [
+      "Run F.Settlement",
+      "Ok"
+    ],
+    "columns": [
+      "Employee",
+      "Code",
+      "Net",
+      "Status",
+      "Disbursed"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "146,200",
+        "Pending",
+        "No"
+      ]
+    ]
+  },
+  "/ClearanceApproval": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Department",
+      "Item",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "Information Technology Department",
+        "Laptop return",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/ExitInterview": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Template",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "Standard exit",
+        "Pending"
+      ]
+    ]
+  },
+  "/EmpSeparationApprovals": {
+    "kind": "list",
+    "actions": [],
+    "columns": [
+      "Employee",
+      "Code",
+      "Settlement",
+      "Status",
+      "Level"
+    ],
+    "rows": [
+      [
+        "Employee Seven",
+        "EMP-007",
+        "146,200",
+        "Pending",
+        "Level 1"
+      ]
+    ]
+  },
+  "/ClearanceTemplate": {
+    "kind": "list",
+    "actions": [
+      "Add Clearance Template"
+    ],
+    "columns": [
+      "Template",
+      "Departments",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Standard clearance",
+        "IT, Finance, Admin, HR",
+        "Active"
+      ]
+    ]
+  },
+  "/ExitInterviewQuestionnaireCategory": {
+    "kind": "list",
+    "actions": [
+      "Add New Category"
+    ],
+    "columns": [
+      "Category",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Role",
+        "Active"
+      ],
+      [
+        "Manager",
+        "Active"
+      ]
+    ]
+  },
+  "/ExitInterviewTemplate": {
+    "kind": "list",
+    "actions": [
+      "Add Exit Interview Template"
+    ],
+    "columns": [
+      "Template",
+      "Questions",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Standard exit",
+        "8",
+        "Active"
+      ]
+    ]
+  },
+  "/EmployeeSeprationSettings": {
+    "kind": "settings",
+    "fields": [
+      [
+        "Inactivate after disbursement",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ],
+      [
+        "Reassign manager",
+        "select",
+        [
+          "Yes",
+          "No"
+        ]
+      ]
+    ]
+  }
+}

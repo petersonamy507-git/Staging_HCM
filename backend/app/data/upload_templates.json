@@ -1,0 +1,1239 @@
+{
+ "advance-salary": {
+  "file": "AdvanceSalaryTemplate",
+  "title": "Employee Advance Salary",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "Amount",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "0",
+   ""
+  ]
+ },
+ "allowance": {
+  "file": "AllowanceTemplate",
+  "title": "Employee Allowance",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "Amount",
+   "Description",
+   "IsTaxable",
+   "TaxDeductionMethod",
+   "AllowanceType",
+   "TaxPercent",
+   "DaysCount",
+   "UnitsCount"
+  ],
+  "options": {
+   "TaxDeductionMethod": [
+    "Deduct from current month",
+    "Distribute in the remaining months"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "0",
+   "",
+   "No",
+   "Deduct from current month",
+   "No",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "area": {
+  "file": "AreaTemplate",
+  "title": "Area",
+  "columns": [
+   "AreaName",
+   "CityName",
+   "ProvinceName",
+   "CountryName"
+  ],
+  "options": {},
+  "sample": [
+   "",
+   "",
+   "",
+   "0"
+  ]
+ },
+ "attendance-request": {
+  "file": "AttendanceRequestTemplate",
+  "title": "Attendance Request",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "AttendanceDate",
+   "InTime",
+   "OutTime",
+   "InDate",
+   "OutDate",
+   "Reason"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "2026-01-31",
+   "09:00",
+   "09:00",
+   "2026-01-31",
+   "2026-01-31",
+   ""
+  ]
+ },
+ "bonus": {
+  "file": "BonusTemplate",
+  "title": "Employee Bonus",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "BonusType",
+   "Amount",
+   "Percentage",
+   "IsTaxable",
+   "AdjustmentMethod",
+   "TaxPercentage",
+   "Description"
+  ],
+  "options": {
+   "BonusType": [
+    "Fixed Amount",
+    "Percentage of Monthly Basic Salary",
+    "Percentage of Monthly Gross Salary"
+   ],
+   "AdjustmentMethod": [
+    "Deduct from current month",
+    "Distribute in remaining months"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "Fixed Amount",
+   "0",
+   "0",
+   "No",
+   "Deduct from current month",
+   "0",
+   ""
+  ]
+ },
+ "city": {
+  "file": "CityTemplate",
+  "title": "City",
+  "columns": [
+   "CityName",
+   "ProvinceName",
+   "CountryName"
+  ],
+  "options": {},
+  "sample": [
+   "",
+   "",
+   "0"
+  ]
+ },
+ "deduction": {
+  "file": "DeductionTemplate",
+  "title": "Employee Deduction",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "Amount",
+   "Count",
+   "Description",
+   "IsTaxable",
+   "TaxPercentage",
+   "DeductionType"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "0",
+   "0",
+   "",
+   "No",
+   "0",
+   "No"
+  ]
+ },
+ "designation": {
+  "file": "DesignationTemplate",
+  "title": "Designation",
+  "columns": [
+   "DesignationName",
+   "DesignationCode"
+  ],
+  "options": {},
+  "sample": [
+   "",
+   ""
+  ]
+ },
+ "employee-asset": {
+  "file": "EmployeeAssetTemplate",
+  "title": "Employee Assets",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "AssetCategory",
+   "AssetType",
+   "RefNo",
+   "SerialNo",
+   "InPossession",
+   "CheckInDate",
+   "CheckOutDate",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "No",
+   "2026-01-31",
+   "2026-01-31",
+   ""
+  ]
+ },
+ "employee-dependant": {
+  "file": "EmployeeDependantTemplate",
+  "title": "Employee Dependants",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "RefNo",
+   "DependentName",
+   "Relation",
+   "CnicNo",
+   "DateOFBirth",
+   "MaritalStatus",
+   "Nominee"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "",
+   "",
+   "",
+   "2026-01-31",
+   "",
+   "No"
+  ]
+ },
+ "employee-education": {
+  "file": "EmployeeEducationTemplate",
+  "title": "Employee Education",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "QualificationType",
+   "InstituteName",
+   "OtherInstituteName",
+   "FieldOfStudy",
+   "OtherFieldOfStudy",
+   "GradeCGPA",
+   "DateFrom",
+   "DateTo",
+   "Majors",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   ""
+  ]
+ },
+ "employee-exit": {
+  "file": "EmployeeExitRequestTemplate",
+  "title": "Employee Exit Request",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "ExitType",
+   "ResignationDate",
+   "ResignReason",
+   "LeavingDate",
+   "InactiveEmployeeAfterFnf",
+   "RestrictUseronLogin",
+   "Reason"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "No",
+   "No",
+   ""
+  ]
+ },
+ "employee-specific": {
+  "file": "EmployeeSpecificTemplate",
+  "title": "Employee Specific",
+  "columns": [
+   "EmployeeCode",
+   "PunchCode",
+   "FirstName",
+   "LastName",
+   "FatherName",
+   "MobileNo",
+   "Email",
+   "AllowAttendanceFromMobile",
+   "AllowAttendanceFromWeb",
+   "RoleTemplate",
+   "AllowEmployeeLogin",
+   "MaritalStatus",
+   "Gender",
+   "DateOfBirth",
+   "PlaceOfBirth",
+   "CnicExpiryDate",
+   "CnicIssuanceDate",
+   "EmiratesID",
+   "EmiratesIDIssuanceDate",
+   "EmiratesIDExpiryDate",
+   "Religion",
+   "Address",
+   "State",
+   "AccountNo",
+   "AccountTitle",
+   "Bank",
+   "BranchCode",
+   "Vendor",
+   "ZipCode",
+   "EmergencyContactPerson",
+   "RelationShip",
+   "RelativeMobileNo",
+   "FamilyCode",
+   "EobiRegistrationNo",
+   "EobiEntryDate",
+   "SocialSecurityNo",
+   "PassportNo",
+   "PassportIssuanceDate",
+   "PassportExpiryDate",
+   "VisaNo",
+   "VisaIssuanceDate",
+   "VisaExpiryDate",
+   "InsuranceTitle",
+   "HealthInsurancePolicyNumber",
+   "HealthInsurancePolicyIssuanceDate",
+   "HealthInsurancePolicyExpiryDate",
+   "EmployeeStatus",
+   "EmployeeGroup",
+   "CostCenter",
+   "Region",
+   "GLClass",
+   "JoiningDate",
+   "ConfirmationDate",
+   "ExpectedConfirmationDays",
+   "ContractStartDate",
+   "ContractEndDate",
+   "ResignDate",
+   "LeavingDate",
+   "LeavingReason",
+   "Nationality",
+   "CnicNo",
+   "EmployeeReportsTo",
+   "Designation",
+   "Division",
+   "Grade",
+   "PersonalLicenseNumber",
+   "NTNNo"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "No",
+   "No",
+   "",
+   "No",
+   "",
+   "",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   "0",
+   "0",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "2026-01-31",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "employee-work-history": {
+  "file": "EmployeeWorkHistoryTemplate",
+  "title": "Employee Work History",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Organization",
+   "Designation",
+   "OtherDesignation",
+   "JobField",
+   "OtherJobField",
+   "CurrentlyWorking",
+   "StartDate",
+   "EndDate",
+   "Salary",
+   "ReasonForLeaving",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "No",
+   "2026-01-31",
+   "2026-01-31",
+   "0",
+   "",
+   ""
+  ]
+ },
+ "leave-request": {
+  "file": "LeaveRequestTemplate",
+  "title": "Leave Request",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "LeaveType",
+   "Duration",
+   "FromDate",
+   "ToDate",
+   "Reason",
+   "AttachmentFileName"
+  ],
+  "options": {
+   "Duration": [
+    "Half Day",
+    "Full Day",
+    "Quarter Day"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "Half Day",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   ""
+  ]
+ },
+ "loan-request": {
+  "file": "LoanRequestTemplate",
+  "title": "Loan Request",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "LoanType",
+   "LoanDate",
+   "Title",
+   "LoanAmount",
+   "MonthlyRepaymentAmount",
+   "RepaymentStartDate",
+   "LoanReasonType",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "",
+   "0",
+   "0",
+   "2026-01-31",
+   "",
+   ""
+  ]
+ },
+ "multiple-shift": {
+  "file": "MultipleShiftTemplate",
+  "title": "Shift Request",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "CurrentShift",
+   "ShiftDate",
+   "DesiredShift",
+   "Reason",
+   "Remarks"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "",
+   "",
+   ""
+  ]
+ },
+ "opening-pf": {
+  "file": "OpeningPFTemplate",
+  "title": "Opening PF",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Year",
+   "Month",
+   "EmployeesShare",
+   "EmployersShare"
+  ],
+  "options": {
+   "Month": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+   ],
+   "Year": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "2020",
+   "January",
+   "0",
+   "0"
+  ]
+ },
+ "overtime-request": {
+  "file": "OverTimeRequestTemplate",
+  "title": "Overtime Request",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "WeekDayOverTimeHours",
+   "HolidayOverTimeHours",
+   "GazettedHolidayOverTimeHours",
+   "SpecialHolidayOverTimeHours",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "0",
+   "0",
+   "0",
+   "0",
+   ""
+  ]
+ },
+ "profit-fund": {
+  "file": "ProfitFundTemplate",
+  "title": "Profit Fund",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Month",
+   "Year",
+   "Amount",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "January",
+   "2026",
+   "0",
+   ""
+  ]
+ },
+ "provident-fund": {
+  "file": "ProvidentFundTemplate",
+  "title": "Provident Fund",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "ProvidentFundType",
+   "EmployeesShare",
+   "OrganizationShare",
+   "ApplyArrears",
+   "IncludeInTax",
+   "CalculatefromSalaryChangeDate",
+   "TaxableType",
+   "TaxDeductionMethod",
+   "Amount",
+   "DeductTaxCredit",
+   "PercentageofEmployeeShare",
+   "PercentageofEmployerShare",
+   "ExitTypetoExcludeEmployershare",
+   "EmployerContributionAfterSpecificMonth",
+   "Description"
+  ],
+  "options": {
+   "ProvidentFundType": [
+    "Fixed Amount",
+    "Percentage Of Basic Salary",
+    "Percentage Of Gross Salary"
+   ],
+   "ApplyArrears": [
+    "Yes",
+    "No"
+   ],
+   "IncludeInTax": [
+    "Yes",
+    "No"
+   ],
+   "CalculatefromSalaryChangeDate": [
+    "Yes",
+    "No"
+   ],
+   "DeductTaxCredit": [
+    "Yes",
+    "No"
+   ],
+   "TaxableType": [
+    "Employee Share",
+    "Employer Share",
+    "Both"
+   ],
+   "TaxDeductionMethod": [
+    "On Monthly Basis",
+    "After Specific Amount"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "Fixed Amount",
+   "0",
+   "0",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Employee Share",
+   "On Monthly Basis",
+   "0",
+   "Yes",
+   "0",
+   "0",
+   "0",
+   "",
+   ""
+  ]
+ },
+ "province": {
+  "file": "ProvinceTemplate",
+  "title": "Province",
+  "columns": [
+   "ProvinceName",
+   "CountryName"
+  ],
+  "options": {},
+  "sample": [
+   "",
+   "0"
+  ]
+ },
+ "recurring-allowance": {
+  "file": "RecurringAllowanceTemplate",
+  "title": "Recurring Allowance",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "AllowanceType",
+   "Condition",
+   "IsIncMonthlySalary",
+   "IsIncPresentOnHolidays",
+   "IsTaxable",
+   "Month",
+   "Year",
+   "IsLeaveApplicable",
+   "DeductionMethod",
+   "DeductionPercentage",
+   "Amount",
+   "Description",
+   "TaxPercent",
+   "DaysCount",
+   "UnitsCount"
+  ],
+  "options": {
+   "Month": [
+    "None",
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+   ],
+   "Year": [
+    "None",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "IsIncMonthlySalary": [
+    "Yes",
+    "No"
+   ],
+   "IsIncPresentOnHolidays": [
+    "Yes",
+    "No"
+   ],
+   "IsTaxable": [
+    "Yes",
+    "No"
+   ],
+   "IsLeaveApplicable": [
+    "Yes",
+    "No"
+   ],
+   "DeductionMethod": [
+    "Perday Amount",
+    "Fixed Percentage"
+   ],
+   "Condition": [
+    "None",
+    "Only For Present Days",
+    "100% Attendance",
+    "Absent Days Deduction",
+    "Post Joining And Pre Joining Deduction"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "No",
+   "None",
+   "Yes",
+   "Yes",
+   "Yes",
+   "None",
+   "None",
+   "Yes",
+   "Perday Amount",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0"
+  ]
+ },
+ "recurring-deduction": {
+  "file": "RecurringDeductionTemplate",
+  "title": "Recurring Deduction",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "DeductionType",
+   "Condition",
+   "IsTaxable",
+   "Amount",
+   "Description",
+   "Month",
+   "Year",
+   "DaysCount"
+  ],
+  "options": {
+   "Year": [
+    "None",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "Month": [
+    "None",
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "No",
+   "",
+   "No",
+   "0",
+   "",
+   "None",
+   "None",
+   "0"
+  ]
+ },
+ "rehire": {
+  "file": "RehireTemplate",
+  "title": "Rehire Employee",
+  "columns": [
+   "CnicNo",
+   "LastName",
+   "FatherName",
+   "MobileNo",
+   "Email",
+   "EmployeeReportsTo",
+   "AllowAttendanceFromMobile",
+   "AllowAttendanceFromWeb",
+   "RoleTemplate",
+   "AllowEmployeeLogin",
+   "MaritalStatus",
+   "Gender",
+   "DateOfBirth",
+   "PlaceOfBirth",
+   "CnicExpiryDate",
+   "CnicIssuanceDate",
+   "EmiratesID",
+   "EmiratesIDIssuanceDate",
+   "EmiratesIDExpiryDate",
+   "Religion",
+   "Address",
+   "State",
+   "AccountNo",
+   "AccountTitle",
+   "Bank",
+   "BranchCode",
+   "Country",
+   "Province",
+   "City",
+   "Area",
+   "Vendor",
+   "ZipCode",
+   "EmergencyContactPerson",
+   "RelationShip",
+   "RelativeMobileNo",
+   "FamilyCode",
+   "EobiRegistrationNo",
+   "EobiEntryDate",
+   "SocialSecurityNo",
+   "PassportNo",
+   "PassportIssuanceDate",
+   "PassportExpiryDate",
+   "VisaNo",
+   "VisaIssuanceDate",
+   "VisaExpiryDate",
+   "InsuranceTitle",
+   "HealthInsurancePolicyNumber",
+   "HealthInsurancePolicyIssuanceDate",
+   "HealthInsurancePolicyExpiryDate",
+   "Station",
+   "Department",
+   "SubDepartment",
+   "Designation",
+   "Division",
+   "Grade",
+   "EmployeeStatus",
+   "EmployeeGroup",
+   "CostCenter",
+   "Region",
+   "GLClass",
+   "JoiningDate",
+   "ConfirmationDate",
+   "ExpectedConfirmationDays",
+   "ContractStartDate",
+   "ContractEndDate",
+   "ResignDate",
+   "LeavingDate",
+   "LeavingReason",
+   "Status",
+   "Nationality",
+   "NTNNo"
+  ],
+  "options": {},
+  "sample": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "No",
+   "No",
+   "",
+   "No",
+   "",
+   "",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   "0",
+   "0",
+   "",
+   "",
+   "0",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "2026-01-31",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "2026-01-31",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   ""
+  ]
+ },
+ "reimbursement": {
+  "file": "ReimbursementTemplate",
+  "title": "Reimbursement",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "RequestDate",
+   "IncludeInPayslip",
+   "ItemDate",
+   "Category",
+   "Item",
+   "RecieptNo",
+   "Amount",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "No",
+   "2026-01-31",
+   "",
+   "",
+   "",
+   "0",
+   ""
+  ]
+ },
+ "salary-changes": {
+  "file": "SalaryChangesTemplate",
+  "title": "Salary Changes",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "ChangeType",
+   "Incremented",
+   "Decremented",
+   "Description"
+  ],
+  "options": {
+   "ChangeType": [
+    "Amount",
+    "Percentage"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "Amount",
+   "",
+   "",
+   ""
+  ]
+ },
+ "worksheet": {
+  "file": "WorkSheetTemplate",
+  "title": "Work Sheet",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "Title",
+   "Date",
+   "Project",
+   "StartDate",
+   "EndDate",
+   "StartTime",
+   "EndTime",
+   "Description"
+  ],
+  "options": {},
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "",
+   "2026-01-31",
+   "",
+   "2026-01-31",
+   "2026-01-31",
+   "09:00",
+   "09:00",
+   ""
+  ]
+ },
+ "_grids": {
+  "attendance-register": {
+   "file": "AttendanceRegisterTemplate",
+   "title": "Attendance Register",
+   "cell": "P",
+   "note": "P = present, P(L) = late, A = absent, H = holiday"
+  },
+  "ammend-employee-shift": {
+   "file": "AmmendEmployeeShiftTemplate",
+   "title": "Amend Employee Shift",
+   "cell": "",
+   "note": "one shift name per day"
+  },
+  "unschedule-employee": {
+   "file": "UnScheduleEmployee",
+   "title": "UnSchedule Employees",
+   "cell": "",
+   "note": "ScheduleName: the schedule to put the employee on"
+  }
+ },
+ "department": {
+  "file": "DepartmentTemplate",
+  "title": "Department",
+  "columns": [
+   "DepartmentName",
+   "DepartmentCode",
+   "Station",
+   "DepartmentHead"
+  ],
+  "options": {},
+  "sample": [
+   "Sample Department",
+   "SD",
+   "",
+   ""
+  ]
+ },
+ "employee-role": {
+  "file": "EmployeeRoleTemplate",
+  "title": "Employee Role",
+  "columns": [
+   "EmployeeCode",
+   "EmployeeName",
+   "RoleTemplate"
+  ],
+  "options": {
+   "RoleTemplate": [
+    "Manager",
+    "User",
+    "SystemAdmin",
+    "HREntityCordinator",
+    "ADMIN",
+    "FirstlineHR",
+    "AccountsHead",
+    "ENTITYHEAD",
+    "System Administrator(Full Access)",
+    "Subordinate Reporting to a Manager(Limited Access)",
+    "Manager(Limited Access)",
+    "HR Manager(Limited Access)"
+   ]
+  },
+  "sample": [
+   "1001",
+   "Sample Employee",
+   "User"
+  ]
+ }
+}

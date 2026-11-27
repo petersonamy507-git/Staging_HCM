@@ -1,0 +1,51 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "D:\\flowhcm\\backend\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--app-dir", "D:\\flowhcm\\backend", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "D:\\flowhcm\\backend",
+      "port": 8000
+    },
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "D:\\flowhcm",
+      "port": 5173
+    },
+    {
+      "name": "sandbox-api",
+      "runtimeExecutable": "D:\\flowhcm\\backend\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--app-dir", "D:\\flowhcm\\backend", "--host", "127.0.0.1", "--port", "8001"],
+      "cwd": "D:\\flowhcm\\backend",
+      "env": { "DATABASE_URL": "sqlite+pysqlite:///D:/AI_CACHE/temp/claude/D--flowhcm/ed66f1cb-be7a-4200-9491-b015742fe5ab/scratchpad/sandbox/sandbox.db" },
+      "port": 8001
+    },
+    {
+      "name": "chat-api",
+      "runtimeExecutable": "D:\\flowhcm\\backend\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--app-dir", "D:\\flowhcm\\backend", "--host", "127.0.0.1", "--port", "8001"],
+      "cwd": "D:\\flowhcm\\backend",
+      "env": { "DATABASE_URL": "sqlite+pysqlite:///D:/AI_CACHE/temp/claude/D--flowhcm/ed66f1cb-be7a-4200-9491-b015742fe5ab/scratchpad/sandbox/sandbox.db", "AI_PROVIDER": "none" },
+      "port": 8001
+    },
+    {
+      "name": "chat-web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5185", "--strictPort", "--host", "127.0.0.1"],
+      "cwd": "D:\\flowhcm",
+      "env": { "VITE_BACKEND_URL": "http://127.0.0.1:8001" },
+      "port": 5185
+    },
+    {
+      "name": "sandbox-web",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5174", "--strictPort"],
+      "cwd": "D:\\flowhcm",
+      "env": { "VITE_BACKEND_URL": "http://127.0.0.1:8001" },
+      "port": 5174
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Main Dashboard",
+  "tabs": [
+    {
+      "id": "ess",
+      "label": "ESS DASHBOARD",
+      "href": "/",
+      "visible": true
+    },
+    {
+      "id": "attendance",
+      "label": "ATTENDANCE DASHBOARD",
+      "href": "/dashboard/attendance",
+      "visible": true
+    },
+    {
+      "id": "payroll",
+      "label": "PAYROLL DASHBOARD",
+      "href": "/dashboard/payroll",
+      "visible": true
+    },
+    {
+      "id": "recruitment",
+      "label": "RECRUITMENT DASHBOARD",
+      "href": "/dashboard/recruitment",
+      "visible": false
+    },
+    {
+      "id": "matrix",
+      "label": "EMPLOYEE MATRIX",
+      "href": "/dashboard/matrix",
+      "visible": true
+    },
+    {
+      "id": "helpdesk",
+      "label": "HELP DESK",
+      "href": "/dashboard/helpdesk",
+      "visible": false
+    },
+    {
+      "id": "organogram",
+      "label": "ORGANOGRAM",
+      "href": "/dashboard/organogram",
+      "visible": true
+    },
+    {
+      "id": "trend",
+      "label": "TREND ANALYSIS",
+      "href": "/dashboard/trend",
+      "visible": false
+    },
+    {
+      "id": "system",
+      "label": "SYSTEM",
+      "href": "/dashboard/system",
+      "visible": true
+    }
+  ]
+}

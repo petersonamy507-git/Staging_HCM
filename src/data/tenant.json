@@ -1,0 +1,21 @@
+{
+  "company": "your company",
+  "off": [
+    { "id": "recruitment", "label": "Recruitment", "connects": "Job request, post, candidates, screening, interviews, and hiring approval" },
+    { "id": "performance", "label": "Performance", "connects": "KPI libraries, reviews, evaluation, and approval" },
+    { "id": "letters", "label": "Letters", "connects": "Employee and candidate letters" },
+    { "id": "expense", "label": "Expense", "connects": "Expense requests that can post into payroll" },
+    { "id": "help-desk", "label": "Help Desk", "connects": "Ticket request, queue, groups, priority, and status" },
+    { "id": "travelling", "label": "Travel", "connects": "Travel request, approval, and reasons" },
+    { "id": "budgeting", "label": "Manpower budgeting", "connects": "Positions, open and transfer position, budget approval" },
+    { "id": "piece-work", "label": "Piece work", "connects": "Piece-rate requests and a payroll process" },
+    { "id": "desk", "label": "Desk management", "connects": "Desk request, floor, and room" },
+    { "id": "onboarding", "label": "Onboarding", "connects": "Templates, tasks, and the welcome board" },
+    { "id": "training", "label": "Training", "connects": "Request, schedule, approval, feedback, and trainers" },
+    { "id": "email", "label": "Email management", "connects": "Template sending" },
+    { "id": "assets", "label": "Employee assets", "connects": "Asset types, requests, transfer, and return" },
+    { "id": "integrations", "label": "Integrations", "connects": "Journal-voucher export and ABHI" },
+    { "id": "scheduled-report", "label": "Scheduled reports", "connects": "Email a saved report on a timer" },
+    { "id": "scheduled-alerts", "label": "Scheduled alerts", "connects": "Send an alert on a timer" }
+  ]
+}

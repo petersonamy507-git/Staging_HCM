@@ -1,0 +1,26 @@
+{
+  "recaptured": [
+    "dashboard-attendance",
+    "dashboard-employee-matrix",
+    "dashboard-ess",
+    "dashboard-organogram",
+    "dashboard-payroll"
+  ],
+  "failed": [],
+  "stillNarrow": 2,
+  "sample": [
+    {
+      "id": "03-qr-login",
+      "width": 411,
+      "height": 684,
+      "bytes": 127336
+    },
+    {
+      "id": "live-signin-1440",
+      "width": 977,
+      "height": 654,
+      "bytes": 420031
+    }
+  ],
+  "lastUrl": "https://ourbasecamp.flowhcm.com/#/dashboard"
+}
