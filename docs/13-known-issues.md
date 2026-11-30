@@ -5,6 +5,7 @@ Skip it when: you are adding a new screen unrelated to the items below.
 
 ## Must fix before go-live
 0. **Security pass of 24 Nov 2026 needs four server steps** (`18-security-review.md`, "Server and deployment actions"): `alembic upgrade head` (adds `users.token_version`; the new code cannot read `users` on MySQL without it), `pip install -r backend/requirements.txt` (defusedxml), `npm audit fix` (Vite advisory GHSA-8g5g-mxqh-grgj), and the https / header / `.env` settings listed there.
+0a. **TEMPORARY: the test site http://54.234.242.199:8084 runs without the encrypted gateway** (since 2026-12-01, owner's request): its frontend is built with `VITE_PLAIN_ORIGINS=http://54.234.242.199:8084` and its backend runs with `GATEWAY_ONLY=false` and `SESSION_COOKIE_SECURE=false`, so API calls, sign-in passwords and the session cookie travel in the clear and show in the browser's Network tab. Never build the production bundle with `VITE_PLAIN_ORIGINS`, and never copy those two `.env` lines to production. Remove all three once https is set up (`src/lib/gateway.ts` `plainOrigin`).
 1. **Employee passwords are `123`** for all employee logins (owner's test instruction). Reset with setup links or `POST /users/{id}/reset-password`.
 2. **No SMTP**: `SMTP_HOST` empty; only the in-app bell works. [UNKNOWN: mail server, sender]
 3. **No hosting, TLS, backups or secrets store** configured. `JWT_SECRET` must be a fresh 48-character value in production.

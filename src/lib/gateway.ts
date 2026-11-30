@@ -12,7 +12,11 @@ const decoder = new TextDecoder()
 export const ownMachine = () => ['localhost', '127.0.0.1', '[::1]', '::1'].includes(window.location.hostname)
 
 /** Whether this page must send its calls through the gateway (the production build, VITE_GATEWAY=on, or any address other than the developer's own machine). */
-export const gatewayWanted = () => import.meta.env.PROD || import.meta.env.VITE_GATEWAY === 'on' || !ownMachine()
+export const gatewayWanted = () => !plainOrigin() && (import.meta.env.PROD || import.meta.env.VITE_GATEWAY === 'on' || !ownMachine())
+
+/** TEMPORARY (remove when the test server has https): the origins named at build time in VITE_PLAIN_ORIGINS (comma-separated, e.g. http://54.234.242.199:8084) send readable calls,
+ * because a plain http address offers no WebCrypto. Empty (the default) = no exception. The server must also run with GATEWAY_ONLY=false. */
+export const plainOrigin = () => (import.meta.env.VITE_PLAIN_ORIGINS ?? '').split(',').map((origin: string) => origin.trim().replace(/\/$/, '')).filter(Boolean).includes(window.location.origin)
 
 /** WebCrypto is only offered on https (and on localhost). */
 export const gatewayAvailable = () => typeof crypto !== 'undefined' && Boolean(crypto.subtle)
